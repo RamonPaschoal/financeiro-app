@@ -1,0 +1,5 @@
+# Os dados ficam só no repositório privado.
+*.json
+*.csv
+*.xls*
+dados*/

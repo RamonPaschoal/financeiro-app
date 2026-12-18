@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Controle Financeiro</title>
+<link rel="icon" type="image/png" href="icones/icon-192.png">
+<link rel="apple-touch-icon" href="icones/apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#fde3ec">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; manifest-src 'self'; connect-src https://api.github.com; form-action 'none'; base-uri 'none'">
+<link rel="stylesheet" href="style.css">
+<script src="tema.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="f-nota" viewBox="0 0 48 48"><g class="ct" transform="rotate(-8 24 24)">
+  <rect class="lilas" x="9" y="10" width="34" height="20" rx="4"/>
+  <rect class="rosa" x="4" y="16" width="36" height="22" rx="4"/>
+  <path class="fio" d="M9 22v-1h1M34 33h1v-1"/>
+  <circle class="amarelo" cx="22" cy="27" r="7"/>
+  <path class="fio" d="M24.6 24.6c-.5-.9-1.5-1.3-2.6-1.3-1.5 0-2.6.7-2.6 1.8 0 2.6 5.3 1.2 5.3 3.9 0 1.1-1.2 1.9-2.7 1.9-1.2 0-2.3-.5-2.8-1.4M22 22v10"/></g></symbol>
+<symbol id="f-moeda" viewBox="0 0 48 48"><g class="ct">
+  <circle class="amarelo" cx="27" cy="28" r="14"/><circle class="creme" cx="20" cy="22" r="15"/><circle class="amarelo" cx="20" cy="22" r="11"/>
+  <path class="fio" d="M24 18.3c-.8-1.4-2.3-2-4-2-2.3 0-4 1.1-4 2.8 0 4 8.2 1.9 8.2 6 0 1.8-1.9 3-4.2 3-1.9 0-3.5-.8-4.3-2.2M20 14.2v15.6"/></g></symbol>
+<symbol id="f-porco" viewBox="0 0 48 48"><g class="ct">
+  <circle class="amarelo" cx="23" cy="9" r="6"/><path class="fio" d="M23 6.4v5.2"/>
+  <path class="rosa" d="M13 34v6h6v-4h9v4h6v-6z"/>
+  <path class="fio" d="M7 27c-3 0-4-2-3-4"/>
+  <ellipse class="rosa" cx="23" cy="26" rx="16" ry="12"/>
+  <path class="rosa2" d="M27 16c1-3 4-5 7-4 0 3 0 5-2 7z"/>
+  <rect class="rosa2" x="35" y="22" width="8" height="10" rx="4"/>
+  <path class="fio" d="M38 26v2M40.5 26v2M18 17.5c3-1 6-1 8-.5"/><circle class="ponto" cx="32" cy="23.5" r="1.4"/></g></symbol>
+<symbol id="f-cartao" viewBox="0 0 48 48"><g class="ct" transform="rotate(-8 24 24)">
+  <rect class="rosa" x="9" y="9" width="34" height="23" rx="4.5"/>
+  <rect class="lilas" x="4" y="15" width="36" height="24" rx="4.5"/>
+  <path class="lilas2" d="M4 21h36v5H4z"/><rect class="amarelo" x="8.5" y="30" width="8" height="5" rx="1.5"/>
+  <path class="fio" d="M28 33h7"/></g></symbol>
+<symbol id="f-sacola" viewBox="0 0 48 48"><g class="ct">
+  <path class="nada" d="M17 18v-4a7 7 0 0 1 14 0v4"/>
+  <path class="rosa" d="M9 16h30l3 24a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3z"/><path class="rosa2" d="M7.2 30h33.6l1.2 10a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3z"/>
+  <path class="fio" d="M17 20v-2M31 20v-2"/>
+  <path class="amarelo" d="M24 36c-5-3.2-6.6-5.2-6.6-7.6 0-3.9 5.2-4.8 6.6-1.2 1.4-3.6 6.6-2.7 6.6 1.2 0 2.4-1.6 4.4-6.6 7.6Z"/></g></symbol>
+<symbol id="f-envelope" viewBox="0 0 48 48"><g class="ct">
+  <rect class="amarelo" x="11" y="6" width="26" height="24" rx="3"/><path class="fio" d="M16 12h10M16 17h16"/>
+  <path class="lilas" d="M5 19l19 12 19-12v19a4 4 0 0 1-4 4H9a4 4 0 0 1-4-4z"/><path class="fio" d="M6 41l13-13M42 41L29 28"/></g></symbol>
+<symbol id="f-agenda" viewBox="0 0 48 48"><g class="ct">
+  <rect class="creme" x="7" y="9" width="34" height="33" rx="5"/><path class="lilas" d="M7 18v-4a5 5 0 0 1 5-5h24a5 5 0 0 1 5 5v4z"/>
+  <path class="fio" d="M16 5v8M32 5v8"/>
+  <path class="rosa" d="M24 37c-5.4-3.5-7.2-5.6-7.2-8.2 0-4.2 5.7-5.2 7.2-1.3 1.5-3.9 7.2-2.9 7.2 1.3 0 2.6-1.8 4.7-7.2 8.2Z"/></g></symbol>
+</defs></svg>
+<header class="topo">
+  <div class="topo-in">
+    <strong class="marca"><svg class="fig" aria-hidden="true"><use href="#f-nota"/></svg>Controle Financeiro</strong>
+    <nav id="nav" aria-label="Seções"></nav>
+    <button class="btn mini sync" id="sync" hidden></button>
+    <button class="btn tema" id="tema" aria-label="Modo escuro" title="Modo escuro">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path class="lua" d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5Z"/><path class="sol" d="M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8ZM12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+    </button>
+    <button class="btn principal" data-ac="novo">Novo lançamento</button>
+  </div>
+</header>
+<main id="tela"></main>
+<dialog id="dlg" aria-labelledby="dlg-titulo"></dialog>
+<div id="aviso" role="status"></div>
+<script src="calculos.js"></script>
+<script src="nuvem.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
